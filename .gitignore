@@ -1,0 +1,30 @@
+# Ambiente Python e caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Arquivos temporários do Jupyter
+.ipynb_checkpoints/
+
+# Configurações locais e credenciais
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.codex/
+.agents/
+.aws/
+
+# Sistema operacional e arquivos de trabalho
+.DS_Store
+Thumbs.db
+Desktop.ini
+tmp/
+*.log
+
+# Cópia local idêntica ao CSV usado no projeto
+/data/occupancy_completo.txt
